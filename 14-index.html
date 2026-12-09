@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ورشتي — دفتر أوامر شغل الورشة على الموبايل</title>
+<meta name="description" content="ورشتي: سجّل كل جهاز بيدخل ورشتك، اعرف خلص ولا لسه، ابعت للعميل رسالة واتساب جاهزة، واعرف مصنعيتك. شغال من غير نت، ١٠٠ جنيه.">
+<meta name="theme-color" content="#14487a">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;background:#eef2f7;color:#101c2b;font-size:17px;line-height:1.65}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(160deg,#14487a,#0b2b4d);color:#fff;padding:36px 0 30px;text-align:center}
+.hero .logo{width:76px;height:76px;border-radius:18px;margin:0 auto 14px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.hero h1{font-size:29px;margin:0 0 8px;font-weight:800;letter-spacing:-.5px}
+.hero p{margin:0 auto;max-width:520px;font-size:17px;opacity:.94}
+.cta{display:inline-block;background:#e8730c;color:#fff;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:14px;margin:18px 6px 0;font-size:17px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.cta.alt{background:rgba(255,255,255,.14);color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.45)}
+.tiny{font-size:13px;opacity:.82;margin-top:12px}
+section{padding:26px 0}
+h2{font-size:22px;margin:0 0 6px}
+.sub{color:#5c6b7a;margin:0 0 16px;font-size:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svc{background:#fff;border-radius:14px;padding:14px;box-shadow:0 1px 3px rgba(16,28,43,.07)}
+.svc h3{margin:0 0 4px;font-size:15.5px}
+.svc p{margin:0;color:#5c6b7a;font-size:14px;line-height:1.55}
+.svc .ic{font-size:19px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:4px 0 10px}
+.shots img{width:100%;border-radius:16px;box-shadow:0 6px 14px rgba(16,28,43,.16)}
+.price{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 10px rgba(16,28,43,.08);border:2px solid #14487a}
+.amount{font-size:40px;font-weight:800;color:#14487a;line-height:1}
+.amount small{font-size:17px;font-weight:700}
+.old{color:#8d9a92;text-decoration:line-through;font-size:16px;margin-right:8px}
+ul.ticks{list-style:none;padding:0;margin:14px 0 0}
+ul.ticks li{padding:7px 0;border-bottom:1px solid #eef2f7;font-size:15.5px}
+ul.ticks li:before{content:"✓";color:#0f6b4f;font-weight:800;margin-left:8px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:15px}
+th,td{padding:11px 10px;text-align:right;border-bottom:1px solid #eef2f7}
+th{background:#e7eef6;color:#14487a;font-size:14px}
+td.y{color:#0f6b4f;font-weight:800}
+td.n{color:#a0aba4}
+.step{background:#fff;border-radius:14px;padding:14px;margin-bottom:10px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 1px 3px rgba(16,28,43,.06)}
+.step .n{background:#14487a;color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;flex:0 0 auto}
+.step b{display:block}
+.step .m{color:#5c6b7a;font-size:14.5px}
+.num{background:#e7eef6;border:2px dashed #14487a;border-radius:12px;padding:12px;text-align:center;font-size:24px;font-weight:800;letter-spacing:1px;margin:10px 0;color:#14487a;direction:ltr}
+.faq{background:#fff;border-radius:14px;padding:4px 14px;box-shadow:0 1px 3px rgba(16,28,43,.06)}
+details{padding:12px 0;border-bottom:1px solid #eef2f7}
+details:last-child{border:0}
+summary{font-weight:700;cursor:pointer;font-size:15.5px}
+details p{margin:8px 0 0;color:#5c6b7a;font-size:14.5px}
+footer{background:#0a1b2e;color:#c3d2e0;padding:26px 0 78px;font-size:14px;text-align:center}
+footer a{color:#8fc2ee}
+.wa{position:fixed;bottom:16px;left:16px;background:#25d366;color:#fff;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:30px;box-shadow:0 6px 18px rgba(0,0,0,.2);font-size:15px;z-index:10}
+</style>
+</head>
+<body>
+<div class="hero">
+  <img class="logo" src="icon.png" alt="ورشتي">
+  <h1>ورشتي</h1>
+  <p>شغل ورشتك كله في الموبايل. كل جهاز بيدخل تسجّله في ثانية، تعرف خلص ولا لسه، وتقول للعميل «شغلك جاهز» برسالة واتساب جاهزة. بيشتغل من غير إنترنت خالص.</p>
+  <a class="cta" href="app/">جرّبه مجانًا</a>
+  <a class="cta alt" href="#price">السعر</a>
+  <div class="tiny">يفتح على طول من المتصفح، ويتثبّت على الشاشة الرئيسية زي أي تطبيق.</div>
+</div>
+
+<section class="wrap">
+  <h2>شكله على الموبايل</h2>
+  <p class="sub">دي صور حقيقية من البرنامج.</p>
+  <div class="shots">
+    <img src="shot-home.png" alt="الرئيسية">
+    <img src="shot-jobs.png" alt="أوامر الشغل">
+    <img src="shot-job.png" alt="تفاصيل الأمر">
+    <img src="shot-report.png" alt="التقرير">
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>ليه الورشة محتاجة ده؟</h2>
+  <p class="sub">لأن الدفتر الورقي بيتوسّخ وبيضيع، والعميل بيسأل «خلص؟» وأنت مش فاكر هو مين ولا دافع كام.</p>
+  <div class="grid">
+    <div class="svc"><div class="ic">🧰</div><h3>استلام شغل في ٣٠ ثانية</h3><p>اسم العميل، رقمه، الحاجة، والعيب. البرنامج يديله رقم أمر، وتلاقيه بعدين بالرقم أو بالاسم.</p></div>
+    <div class="svc"><div class="ic">💵</div><h3>عربون وباقي محسوب</h3><p>تسجّل العربون، والبرنامج بيحسب الباقي لوحده. تعرف مين عليه فلوس قبل ما تسلّم.</p></div>
+    <div class="svc"><div class="ic">🔧</div><h3>المصنعية = مكسبك</h3><p>قطع الغيار بتتحسب بسعرها، والمصنعية هي كسبك. التقرير يقولك كسبت كام في النهاردة والشهر.</p></div>
+    <div class="svc"><div class="ic">💬</div><h3>رسالة واتساب جاهزة</h3><p>«استلمنا جهازك» و«شغلك جاهز والتكلفة كذا» و«تذكير بالاستلام». تكتبها البرنامج وتبعت بضغطة.</p></div>
+    <div class="svc"><div class="ic">🧾</div><h3>وصل استلام للعميل</h3><p>وصل فيه رقم الأمر والعيب والتكلفة. يتطبع أو يتبعت على واتساب، والعميل يبقى معاه ورقة.</p></div>
+    <div class="svc"><div class="ic">📋</div><h3>مفيش أمر يتهرب</h3><p>شاشة واحدة فيها اللي تحت الإصلاح، واللي جاهز، واللي متأخر عن الميعاد. مش هتنسى جهاز حد.</p></div>
+    <div class="svc"><div class="ic">📊</div><h3>تقرير النهاردة والشهر</h3><p>عدد الأوامر، قيمة الشغل، مصنعيتك، واللي حصّلته. تعرف شغلك ماشي صح ولا لأ.</p></div>
+    <div class="svc"><div class="ic">📴</div><h3>من غير نت</h3><p>النت بيقطع في الورشة؟ مش مشكلة. كل حاجة بتتحفظ على الموبايل، ومفيش حساب ولا سيرفر.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>المجاني والكامل</h2>
+  <p class="sub">جرّب المجاني الأول. لو عجبك، الكود بيفتح كل حاجة ويفضل معاك للأبد.</p>
+  <table>
+    <tr><th>الحاجة</th><th>مجاني</th><th>كامل</th></tr>
+    <tr><td>تسجيل أوامر شغل</td><td>١٠ في الشهر</td><td class="y">بلا حدود</td></tr>
+    <tr><td>رسائل واتساب جاهزة</td><td class="y">✓</td><td class="y">✓</td></tr>
+    <tr><td>تقرير النهاردة</td><td class="y">✓</td><td class="y">✓</td></tr>
+    <tr><td>تقرير الشهر</td><td class="n">✕</td><td class="y">✓</td></tr>
+    <tr><td>وصل استلام يتطبع أو يتبعت</td><td class="n">✕</td><td class="y">✓</td></tr>
+    <tr><td>نسخة احتياطية واسترجاع</td><td class="y">✓</td><td class="y">✓</td></tr>
+  </table>
+</section>
+
+<section class="wrap" id="price">
+  <h2>السعر</h2>
+  <p class="sub">دفعة واحدة، ومفيش اشتراك شهري ولا تجديد.</p>
+  <div class="price">
+    <div class="amount">١٠٠ <small>جنيه</small></div>
+    <div style="margin-top:8px"><span class="old">١٥٠ جنيه</span> عرض أول ٥٠ ورشة.</div>
+    <ul class="ticks">
+      <li>أوامر شغل بلا حدود، وتقرير الشهر كامل.</li>
+      <li>وصل استلام يتطبع أو يتبعت للعميل على واتساب.</li>
+      <li>نسخة احتياطية واسترجاع في أي وقت.</li>
+      <li>شرح وتركيب على الواتساب لو حبيت.</li>
+    </ul>
+    <a class="cta" style="display:block;text-align:center;margin-top:16px" href="https://wa.me/201552488196?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%88%D8%B1%D8%B4%D8%AA%D9%8A%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">اطلبه على واتساب</a>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>إزاي تشتريه؟</h2>
+  <p class="sub">٤ خطوات، ومش محتاج كارت ولا حساب بنك.</p>
+  <div class="step"><div class="n">١</div><div><b>جرّب النسخة المجانية</b><div class="m">افتح اللينك من موبايلك، وضيفه من الشاشة الرئيسية «إضافة إلى الشاشة الرئيسية».</div></div></div>
+  <div class="step"><div class="n">٢</div><div><b>حوّل ١٠٠ جنيه فودافون كاش</b><div class="m">على الرقم ده:</div><div class="num">01060106203</div></div></div>
+  <div class="step"><div class="n">٣</div><div><b>ابعت صورة التحويل على واتساب</b><div class="m">على <b dir="ltr">01552488196</b> — واكتب اسم ورشتك.</div></div></div>
+  <div class="step"><div class="n">٤</div><div><b>يوصلك كود التفعيل</b><div class="m">تكتبه في البرنامج من «الإعدادات ← عندي كود تفعيل»، والنسخة الكاملة تفتح على طول. الكود بيشتغل من غير نت.</div></div></div>
+</section>
+
+<section class="wrap">
+  <h2>أسئلة بتتكرر</h2>
+  <div class="faq">
+    <details><summary>محتاج إنترنت؟</summary><p>لأ. أول مرة بس تفتحه وأنت على نت عشان يتحمّل على الموبايل، وبعد كده يشتغل عادي والنت مقطوع.</p></details>
+    <details><summary>بياناتي بتروح فين؟</summary><p>على موبايلك بس. مفيش سيرفر ولا حساب، ومحدش يقدر يشوف شغل ورشتك ولا فلوسك.</p></details>
+    <details><summary>لو غيّرت الموبايل؟</summary><p>من «الإعدادات ← نزّل نسخة احتياطية» بتطلع ملف فيه كل حاجة. تفتح البرنامج على الموبايل الجديد وترجّعه بالملف.</p></details>
+    <details><summary>ينفع لورشة إيه؟</summary><p>أي مكان بيستلم حاجة ويتصلح ويرجع: صيانة موبايلات، تكييف وثلاجات، كهربائي، سباك، نجار، ألوميتال، سمكرة، صيانة أجهزة، ومشغل خياطة.</p></details>
+    <details><summary>الفرق بينه وبين «دفتر المحل»؟</summary><p>«دفتر المحل» للمحل اللي بيبيع حاجات بالقطعة وبيحسب مخزون وأرباح. «ورشتي» للورشة اللي بتستلم شغل من العميل وترجّعه تاني، فبتدور على رقم أمر وحالة وتسليم ومصنعية.</p></details>
+    <details><summary>الكود بيشتغل على كام موبايل؟</summary><p>جهاز واحد. لو غيّرت الموبايل كلمنا على الواتساب ونظبطها.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b style="color:#fff;font-size:16px">ورشتي</b> — دفتر أوامر شغل الورشة<br>
+    واتساب: <a href="https://wa.me/201552488196" dir="ltr">01552488196</a> · فودافون كاش: <span dir="ltr">01060106203</span><br>
+    <a href="app/">افتح البرنامج</a> · <a href="https://storysaqr-cmd.github.io/matjar/">باقي برامجنا وخدماتنا</a>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/201552488196?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%88%D8%B1%D8%B4%D8%AA%D9%8A">واتساب</a>
+</body>
+</html>
