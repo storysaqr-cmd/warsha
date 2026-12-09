@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ورشتي — أوامر شغل الورشة</title>
+<meta name="description" content="دفتر أوامر شغل الورشة: استلام، عيب، قطع غيار، مصنعية، عربون، وتسليم. شغال من غير نت.">
+<meta name="theme-color" content="#14487a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEcklEQVR4nO3dPXITSwCF0ZGLlAyKLeH9EEGMI/aDt0TZGQuAgBJljCXPT/d099xzcqwpdL9pSdbjnabOvPv4+Vfra6Cex/u7U+treKrpxRg709Q2it0f2Oi5Zu8Ydnsww2eJvUKo/iCGzxa1Q6j2ww2fkmqFUPyHGj41lQ7hpuQPM35qK72xIjUZPi2UOA02nwDGTysltrcpAOOnta0bXB2A8dOLLVtcFYDx05u1m1wcgPHTqzXbXBSA8dO7pRudHYDxM4olW50VgPEzmrmbfTUA42dUc7Zb9KsQMJqrAbj7M7rXNnwxAOPnKK5t2Usgor0YgLs/R3Np004Aov0XgLs/R/XStp0ARPsnAHd/ju75xp0ARPsbgLs/KZ5u3QlANAEQ7WaavPwhz3nzTgCiCYBoAiCaAIh28gaYZE4AogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBob1pfwBE8fP/a5HHf335p8rhH4r8J3qDV8J8TwnpeAq3Uy/inqa9rGY0AVuhxcD1e0wgEQDQBLNTznbbna+uVAIgmAKIJgGgCIJoAiOarEDtY+5tan+rU5wSobMvXFHzFoT4BVFRiwCKoSwBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtCG/Depbkpe1/LsZ8XtLQwVg+H07Pz8jhTBEAIY/lpFC6P49gPGPa4TnrvsAoKauAxjhDnJNiev3d1BX1wEcwZYB9D6eI+j2n0f35B9Lr2+InQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBtiH8VYnQ/Pr1d9ec+fPtZ+Ep4zglQ2drxb/2zzCOAikoMWAR1CYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgAqKvFlNl+Iq0sAlW0ZsPHX5+vQOzDkfjkBiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGjdBvD+9kvrS6CQnp/LbgOAPXQdQM93Dubp/TnsOgCorfsAer+DcNkIz93p3cfPv1pfxFwP37+2vgRmGGH4Z0MFcCaEPo00/LMhA4BSun8PADUJgGgCIJoAiCYAot083t+dWl8EtPB4f3dyAhBNAEQTANEEQLSbafrzZqD1hcCezpt3AhBNAET7G4CXQaR4unUnANH+CcApwNE937gTgGj/BeAU4Khe2rYTgGgvBuAU4GgubdoJQLSLATgFOIprW756AoiA0b22YS+BiPZqAE4BRjVnu7NOABEwmrmbnf0SSASMYslWF70HEAG9W7rRxW+CRUCv1mxz1adAIqA3aze5+mNQEdCLLVvc9HsAEdDa1g1u/kWYCGilxPaKjtf/bYY9lLzpFv0qhNOA2kpvrNpgnQaUVOvmWv2OLQS2qP2qYreXLEJgib1eTu/+ml0IXLP3+8imb1rFwDS1/fCku09tRHFsvX1S+BvnjC2EXXPRjAAAAABJRU5ErkJggg==" sizes="192x192">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEcklEQVR4nO3dPXITSwCF0ZGLlAyKLeH9EEGMI/aDt0TZGQuAgBJljCXPT/d099xzcqwpdL9pSdbjnabOvPv4+Vfra6Cex/u7U+treKrpxRg709Q2it0f2Oi5Zu8Ydnsww2eJvUKo/iCGzxa1Q6j2ww2fkmqFUPyHGj41lQ7hpuQPM35qK72xIjUZPi2UOA02nwDGTysltrcpAOOnta0bXB2A8dOLLVtcFYDx05u1m1wcgPHTqzXbXBSA8dO7pRudHYDxM4olW50VgPEzmrmbfTUA42dUc7Zb9KsQMJqrAbj7M7rXNnwxAOPnKK5t2Usgor0YgLs/R3Np004Aov0XgLs/R/XStp0ARPsnAHd/ju75xp0ARPsbgLs/KZ5u3QlANAEQ7WaavPwhz3nzTgCiCYBoAiCaAIh28gaYZE4AogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBob1pfwBE8fP/a5HHf335p8rhH4r8J3qDV8J8TwnpeAq3Uy/inqa9rGY0AVuhxcD1e0wgEQDQBLNTznbbna+uVAIgmAKIJgGgCIJoAiOarEDtY+5tan+rU5wSobMvXFHzFoT4BVFRiwCKoSwBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtCG/Depbkpe1/LsZ8XtLQwVg+H07Pz8jhTBEAIY/lpFC6P49gPGPa4TnrvsAoKauAxjhDnJNiev3d1BX1wEcwZYB9D6eI+j2n0f35B9Lr2+InQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBtiH8VYnQ/Pr1d9ec+fPtZ+Ep4zglQ2drxb/2zzCOAikoMWAR1CYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgAqKvFlNl+Iq0sAlW0ZsPHX5+vQOzDkfjkBiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGjdBvD+9kvrS6CQnp/LbgOAPXQdQM93Dubp/TnsOgCorfsAer+DcNkIz93p3cfPv1pfxFwP37+2vgRmGGH4Z0MFcCaEPo00/LMhA4BSun8PADUJgGgCIJoAiCYAot083t+dWl8EtPB4f3dyAhBNAEQTANEEQLSbafrzZqD1hcCezpt3AhBNAET7G4CXQaR4unUnANH+CcApwNE937gTgGj/BeAU4Khe2rYTgGgvBuAU4GgubdoJQLSLATgFOIprW756AoiA0b22YS+BiPZqAE4BRjVnu7NOABEwmrmbnf0SSASMYslWF70HEAG9W7rRxW+CRUCv1mxz1adAIqA3aze5+mNQEdCLLVvc9HsAEdDa1g1u/kWYCGilxPaKjtf/bYY9lLzpFv0qhNOA2kpvrNpgnQaUVOvmWv2OLQS2qP2qYreXLEJgib1eTu/+ml0IXLP3+8imb1rFwDS1/fCku09tRHFsvX1S+BvnjC2EXXPRjAAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ورشتي">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
+  background:#eef2f7;color:#101c2b;font-size:17px;line-height:1.5;
+  padding-bottom:86px;overscroll-behavior-y:contain;
+}
+header.top{
+  position:sticky;top:0;z-index:20;background:#14487a;color:#fff;
+  padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;align-items:center;gap:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,.16)
+}
+header.top h1{font-size:19px;margin:0;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.top .sub{font-size:12px;opacity:.88;font-weight:500;display:block;margin-top:2px}
+.iconbtn{background:rgba(255,255,255,.16);border:0;color:#fff;width:42px;height:42px;border-radius:12px;font-size:19px;display:flex;align-items:center;justify-content:center}
+.iconbtn:active{background:rgba(255,255,255,.3)}
+main{padding:12px 12px 8px;max-width:640px;margin:0 auto}
+.card{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(16,28,43,.08)}
+h2{font-size:17px;margin:0 0 10px;font-weight:800}
+h3{font-size:15px;margin:0 0 6px;font-weight:700}
+.muted{color:#5c6b7a;font-size:14px}
+.row{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.grow{flex:1;min-width:0}
+.big{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.blue{color:#14487a}.red{color:#c0392b}.amber{color:#a9720b}.green{color:#0f6b4f}
+button{font-family:inherit}
+.btn{border:0;border-radius:14px;background:#14487a;color:#fff;font-size:17px;font-weight:700;padding:14px 18px;min-height:52px;width:100%;display:block}
+.btn:active{transform:scale(.985);filter:brightness(.95)}
+.btn.sec{background:#e3ecf5;color:#14487a}
+.btn.acc{background:#e8730c}
+.btn.warn{background:#c0392b}
+.btn.ghost{background:#fff;color:#14487a;border:2px solid #cfdcea}
+.btn.sm{min-height:42px;padding:8px 12px;font-size:15px;width:auto;border-radius:11px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:#fff;border-radius:14px;padding:11px 8px;text-align:center;box-shadow:0 1px 3px rgba(16,28,43,.07)}
+.stat b{display:block;font-size:21px;font-weight:800;line-height:1.2}
+.stat span{font-size:12.5px;color:#5c6b7a}
+.job{background:#fff;border-radius:14px;padding:12px 13px;margin-bottom:9px;box-shadow:0 1px 3px rgba(16,28,43,.07)}
+.job:active{background:#f6f9fc}
+.job .nm{font-weight:800;font-size:16px}
+.pill{font-size:12px;font-weight:800;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.pill.open{background:#fdf0dd;color:#a9720b}
+.pill.ready{background:#e2f4ea;color:#0f6b4f}
+.pill.delivered{background:#e6ebf1;color:#5c6b7a}
+.pill.canceled{background:#fbe4e1;color:#c0392b}
+.chips{display:flex;flex-wrap:wrap;gap:7px;padding:2px 0 10px}
+.chip{background:#fff;border:1.5px solid #d7e2ee;color:#3b4b5c;border-radius:20px;padding:8px 14px;font-size:14px;font-weight:700;white-space:nowrap}
+.chip.on{background:#14487a;border-color:#14487a;color:#fff}
+.search{width:100%;border:1.5px solid #d7e2ee;border-radius:13px;padding:13px 14px;font-size:16px;font-family:inherit;background:#fff;margin-bottom:10px}
+input,select,textarea{font-family:inherit}
+.field{margin-bottom:11px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:5px;color:#3b4b5c}
+.field input,.field select,.field textarea{
+  width:100%;border:1.5px solid #d7e2ee;border-radius:12px;padding:13px 12px;font-size:17px;background:#fff;color:#101c2b
+}
+.field input:focus,.field textarea:focus{outline:2px solid #14487a;border-color:#14487a}
+.field .hint{font-size:12.5px;color:#7b8896;margin-top:4px}
+nav.tabs{
+  position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;display:flex;
+  border-top:1px solid #dde6ef;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 12px rgba(16,28,43,.06)
+}
+nav.tabs button{flex:1;background:none;border:0;padding:9px 2px 10px;font-size:11.5px;color:#7b8896;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav.tabs button .ic{font-size:21px;line-height:1}
+nav.tabs button.on{color:#14487a}
+nav.tabs button.on .ic{transform:translateY(-1px)}
+#sheetWrap{position:fixed;inset:0;z-index:60;display:none}
+#sheetWrap.on{display:block}
+#sheetWrap .bd{position:absolute;inset:0;background:rgba(9,18,29,.5)}
+#sheetWrap .sh{position:absolute;left:0;right:0;bottom:0;background:#f4f7fb;border-radius:20px 20px 0 0;max-height:92vh;overflow-y:auto;padding:8px 14px calc(18px + env(safe-area-inset-bottom));animation:up .18s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:translateY(0);opacity:1}}
+.sh .bar{width:44px;height:5px;border-radius:5px;background:#cdd8e4;margin:4px auto 12px}
+#toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#101c2b;color:#fff;padding:11px 18px;border-radius:24px;font-size:14.5px;font-weight:700;z-index:90;opacity:0;pointer-events:none;transition:opacity .2s;max-width:88%;text-align:center}
+#toast.on{opacity:.96}
+.lock{background:#fff8ec;border:1.5px dashed #e8a33d;border-radius:14px;padding:12px 13px;font-size:14.5px}
+.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eef3f8;font-size:15px}
+.kv:last-child{border:0}
+.kv span:first-child{color:#5c6b7a}
+.kv b{font-weight:800}
+table.rep{width:100%;border-collapse:collapse;font-size:14.5px}
+table.rep th,table.rep td{padding:8px 6px;text-align:right;border-bottom:1px solid #eef3f8}
+table.rep th{color:#5c6b7a;font-size:13px;font-weight:700}
+#printArea{display:none}
+@media print{
+  body>*{display:none!important}
+  body>#printArea{display:block!important;padding:10px;font-size:14px}
+  @page{margin:12mm}
+}
+@media(min-width:560px){.grid2{grid-template-columns:1fr 1fr 1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="grow">
+    <h1 id="shopName">ورشتي</h1>
+    <span class="sub" id="topSub"></span>
+  </div>
+  <button class="iconbtn" onclick="openInstall()" aria-label="تثبيت">⬇️</button>
+  <button class="iconbtn" onclick="setTab('settings')" aria-label="الإعدادات">⚙️</button>
+</header>
+
+<main id="view"></main>
+
+<nav class="tabs">
+  <button data-t="home" onclick="setTab('home')" class="on"><span class="ic">🏠</span>الرئيسية</button>
+  <button data-t="jobs" onclick="setTab('jobs')"><span class="ic">🧰</span>الأوامر</button>
+  <button data-t="report" onclick="setTab('report')"><span class="ic">📊</span>التقرير</button>
+  <button data-t="settings" onclick="setTab('settings')"><span class="ic">⚙️</span>الإعدادات</button>
+</nav>
+
+<div id="sheetWrap" onclick="if(event.target.id==='sheetWrap'||event.target.className==='bd')closeSheet()">
+  <div class="bd"></div>
+  <div class="sh" id="sheetBody"></div>
+</div>
+<div id="toast"></div>
+<div id="printArea"></div>
+
+<script>
+/* ================== الأساسيات ================== */
+var K='warsha_v1';
+var FREE_JOBS=10;
+var MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+var ST={open:'تحت الإصلاح',ready:'جاهز للاستلام',delivered:'اتسلم',canceled:'ملغي'};
+
+function blank(){ return {shop:'',jobs:[],counter:1,lic:{on:false,code:''}} }
+function load(){
+  try{ var d=JSON.parse(localStorage.getItem(K)||'null'); if(d&&d.jobs) { if(!d.lic) d.lic={on:false,code:''}; if(!d.counter) d.counter=1; return d } }catch(e){}
+  return blank();
+}
+var db=load();
+function save(){ try{ localStorage.setItem(K,JSON.stringify(db)) }catch(e){ toast('مش قادر يحفظ — مساحة الموبايل مليانة') } }
+function uid(){ return 'j'+Date.now().toString(36)+Math.random().toString(36).slice(2,6) }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] }) }
+function num(v){
+  var s=String(v==null?'':v).replace(/[٠-٩]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'.indexOf(d) }).replace(/[^\d.\-]/g,'');
+  var n=parseFloat(s); return isNaN(n)?0:n;
+}
+function money(n){ return Math.round(num(n)).toLocaleString('en-US')+' ج.م' }
+function sh(n){ return Math.round(num(n)).toLocaleString('en-US') }
+function fmtDate(ts){ if(!ts) return '—'; var d=new Date(ts); return d.getDate()+' '+MONTHS[d.getMonth()] }
+function fmtDT(ts){
+  if(!ts) return '—'; var d=new Date(ts), h=d.getHours(), m=d.getMinutes();
+  var ap=h<12?'ص':'م', hh=h%12; if(hh===0) hh=12;
+  return fmtDate(ts)+' · '+hh+':'+String(m).padStart(2,'0')+' '+ap;
+}
+function startOfDay(ts){ var d=new Date(ts); d.setHours(0,0,0,0); return d.getTime() }
+function todayRange(){ var s=startOfDay(Date.now()); return [s,s+86399999] }
+function monthRange(ts){ var d=new Date(ts||Date.now()); return [new Date(d.getFullYear(),d.getMonth(),1).getTime(), new Date(d.getFullYear(),d.getMonth()+1,1).getTime()-1] }
+function inR(ts,r){ return ts>=r[0]&&ts<=r[1] }
+function total(j){ return num(j.parts)+num(j.labor) }
+function paid(j){ return num(j.paid) }
+function rest(j){ return Math.max(0,total(j)-paid(j)) }
+function full(){ return !!(db.lic&&db.lic.on) }
+function find(id){ for(var i=0;i<db.jobs.length;i++){ if(db.jobs[i].id===id) return db.jobs[i] } return null }
+function jobsIn(r){ return db.jobs.filter(function(j){ return inR(j.inAt,r) && j.status!=='canceled' }) }
+function monthCount(){ return jobsIn(monthRange()).length }
+function sortedJobs(){ return db.jobs.slice().sort(function(a,b){ return b.inAt-a.inAt }) }
+function openJobs(){ return db.jobs.filter(function(j){ return j.status==='open' }) }
+function readyJobs(){ return db.jobs.filter(function(j){ return j.status==='ready' }) }
+function owed(){ return db.jobs.reduce(function(s,j){ return j.status==='canceled'?s:s+rest(j) },0) }
+function toast(m){ if(window.__silent) return; var t=document.getElementById('toast'); t.textContent=m; t.className='on'; clearTimeout(window.__tt); window.__tt=setTimeout(function(){ t.className='' },2200) }
+function sheet(html){ document.getElementById('sheetBody').innerHTML='<div class="bar"></div>'+html; document.getElementById('sheetWrap').className='on' }
+function closeSheet(){ document.getElementById('sheetWrap').className='' }
+var SECRET='WARSHA-EG-2026-4b81d2af';
+function sha256Bytes(bytes){
+  var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+  0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+  0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+  0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+  0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+  0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+  0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+  0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  var l=bytes.length, withOne=l+1, padTo=Math.ceil((withOne+8)/64)*64;
+  var m=new Uint8Array(padTo); m.set(bytes); m[l]=0x80;
+  var bitLen=l*8, hi=Math.floor(bitLen/4294967296), lo=bitLen>>>0;
+  m[padTo-8]=(hi>>>24)&255; m[padTo-7]=(hi>>>16)&255; m[padTo-6]=(hi>>>8)&255; m[padTo-5]=hi&255;
+  m[padTo-4]=(lo>>>24)&255; m[padTo-3]=(lo>>>16)&255; m[padTo-2]=(lo>>>8)&255; m[padTo-1]=lo&255;
+  var w=new Array(64);
+  for(var off=0; off<padTo; off+=64){
+    for(var i=0;i<16;i++) w[i]=((m[off+i*4]<<24)|(m[off+i*4+1]<<16)|(m[off+i*4+2]<<8)|m[off+i*4+3])|0;
+    for(i=16;i<64;i++){
+      var s0=(rotr(w[i-15],7)^rotr(w[i-15],18)^(w[i-15]>>>3));
+      var s1=(rotr(w[i-2],17)^rotr(w[i-2],19)^(w[i-2]>>>10));
+      w[i]=(w[i-16]+s0+w[i-7]+s1)|0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for(i=0;i<64;i++){
+      var S1=rotr(e,6)^rotr(e,11)^rotr(e,25);
+      var ch=(e&f)^((~e)&g);
+      var t1=(h+S1+ch+K[i]+w[i])|0;
+      var S0=rotr(a,2)^rotr(a,13)^rotr(a,22);
+      var mj=(a&b)^(a&c)^(b&c);
+      var t2=(S0+mj)|0;
+      h=g; g=f; f=e; e=(d+t1)|0; d=c; c=b; b=a; a=(t1+t2)|0;
+    }
+    H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;
+    H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0;
+  }
+  var out=new Uint8Array(32);
+  for(i=0;i<8;i++){ out[i*4]=(H[i]>>>24)&255; out[i*4+1]=(H[i]>>>16)&255; out[i*4+2]=(H[i]>>>8)&255; out[i*4+3]=H[i]&255; }
+  return out;
+}
+function rotr(x,n){ return (x>>>n)|(x<<(32-n)) }
+function utf8(str){
+  var out=[],i,c;
+  for(i=0;i<str.length;i++){
+    c=str.charCodeAt(i);
+    if(c<128) out.push(c);
+    else if(c<2048){ out.push(192|(c>>6),128|(c&63)); }
+    else { out.push(224|(c>>12),128|((c>>6)&63),128|(c&63)); }
+  }
+  return new Uint8Array(out);
+}
+function hmacSha256(keyStr,msgStr){
+  var key=utf8(keyStr), msg=utf8(msgStr);
+  if(key.length>64) key=sha256Bytes(key);
+  var ip=new Uint8Array(64), op=new Uint8Array(64);
+  for(var i=0;i<64;i++){ var k=i<key.length?key[i]:0; ip[i]=k^0x36; op[i]=k^0x5c; }
+  var inner=new Uint8Array(64+msg.length); inner.set(ip); inner.set(msg,64);
+  var ih=sha256Bytes(inner);
+  var outer=new Uint8Array(64+32); outer.set(op); outer.set(ih,64);
+  return sha256Bytes(outer);
+}
+function codeFor(i){
+  var h=hmacSha256(SECRET,'warsha-full-'+i), s='';
+  for(var k=0;k<12;k++) s+=String(h[k]%10);
+  return s;
+}
+function digitsOnly(s){
+  var map={'٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9','۰':'0','۱':'1','۲':'2','۳':'3','۴':'4','۵':'5','۶':'6','۷':'7','۸':'8','۹':'9'};
+  return String(s||'').replace(/[٠-٩۰-۹]/g,function(d){return map[d]||''}).replace(/[^0-9]/g,'');
+}
+function prettyCode(c){ return c.slice(0,4)+'-'+c.slice(4,8)+'-'+c.slice(8,12) }
+function checkCode(input){
+  var c=digitsOnly(input);
+  if(c.length!==12) return false;
+  for(var i=1;i<=500;i++){ if(codeFor(i)===c) return true }
+  return false;
+}
+
+/* ================== الشاشات ================== */
+var tab='home', jobFilter='all', jobSearch='';
+var view=document.getElementById('view');
+
+function setTab(t){ tab=t; var bs=document.querySelectorAll('nav.tabs button'); for(var i=0;i<bs.length;i++) bs[i].classList.toggle('on',bs[i].getAttribute('data-t')===t); render(); window.scrollTo(0,0) }
+
+function render(){
+  document.getElementById('shopName').textContent = db.shop||'ورشتي';
+  var o=openJobs().length, r=readyJobs().length;
+  document.getElementById('topSub').textContent = o+' تحت الإصلاح · '+r+' جاهز للاستلام';
+  if(tab==='home') view.innerHTML=vHome();
+  else if(tab==='jobs') view.innerHTML=vJobs();
+  else if(tab==='report') view.innerHTML=vReport();
+  else view.innerHTML=vSettings();
+}
+
+function jobCard(j){
+  var late = (j.status==='open'||j.status==='ready') && j.dueAt && j.dueAt < Date.now();
+  return '<div class="job" onclick="openJob(\''+j.id+'\')">'
+    +'<div class="row between"><div class="nm grow">'+(j.no?'#'+j.no+' · ':'')+esc(j.item||'شغل')+'</div>'
+    +'<span class="pill '+j.status+'">'+ST[j.status]+'</span></div>'
+    +'<div class="muted" style="margin-top:3px">'+esc(j.cust||'بدون اسم')+(j.phone?' · '+esc(j.phone):'')+'</div>'
+    +'<div class="row between" style="margin-top:6px;align-items:flex-end">'
+    +'<span class="muted" style="font-size:13.5px;white-space:nowrap">'+(j.status==='delivered'?('اتسلم '+fmtDate(j.outAt)):(late?'<b class="red">متأخر</b> · '+fmtDate(j.dueAt):('تسليم '+fmtDate(j.dueAt))))+'</span>'
+    +'<span style="white-space:nowrap"><b class="'+(rest(j)>0?'blue':'green')+'">'+money(total(j))+'</b>'
+    +(rest(j)>0?' <span class="muted" style="font-size:12.5px">باقي '+sh(rest(j))+'</span>':'')+'</span>'
+    +'</div></div>';
+}
+
+function vHome(){
+  var t=todayRange(), todayJobs=jobsIn(t);
+  var laborToday=todayJobs.reduce(function(s,j){ return s+num(j.labor) },0);
+  var h='<div class="grid3" style="margin-bottom:12px">'
+    +'<div class="stat"><b class="amber">'+openJobs().length+'</b><span>تحت الإصلاح</span></div>'
+    +'<div class="stat"><b class="green">'+readyJobs().length+'</b><span>جاهز للاستلام</span></div>'
+    +'<div class="stat"><b class="red">'+sh(owed())+'</b><span>عند العملاء (ج.م)</span></div>'
+    +'</div>';
+  h+='<button class="btn" onclick="openJobForm()" style="margin-bottom:12px">➕ استلام شغل جديد</button>';
+
+  var late=db.jobs.filter(function(j){ return (j.status==='open'||j.status==='ready') && j.dueAt && j.dueAt<Date.now() });
+  if(late.length){
+    h+='<div class="card" style="border:1.5px solid #f0c9c2"><h3 class="red">⚠️ متأخر عن الميعاد ('+late.length+')</h3>'
+      +late.map(jobCard).join('')+'</div>';
+  }
+  var due=db.jobs.filter(function(j){ return (j.status==='open'||j.status==='ready') && j.dueAt && inR(j.dueAt,t) && !(j.dueAt<Date.now()) });
+  if(due.length){
+    h+='<div class="card"><h3>📅 تسليم النهاردة ('+due.length+')</h3>'+due.map(jobCard).join('')+'</div>';
+  }
+  var shown={}; late.concat(due).forEach(function(j){ shown[j.id]=1 });
+  var ready=readyJobs().filter(function(j){ return !shown[j.id] });
+  if(ready.length){
+    h+='<div class="card"><h3>✅ جاهز ومستني العميل ('+ready.length+')</h3>'+ready.slice(0,6).map(jobCard).join('')+'</div>';
+  }
+  h+='<div class="card"><h3>النهاردة</h3>'
+    +'<div class="kv"><span>أوامر استلمتها النهاردة</span><b>'+todayJobs.length+'</b></div>'
+    +'<div class="kv"><span>مصنعيتك النهاردة</span><b class="green">'+money(laborToday)+'</b></div>'
+    +'<div class="kv"><span>إجمالي اللي عند العملاء</span><b class="red">'+money(owed())+'</b></div></div>';
+  if(db.jobs.length===0){
+    h+='<div class="card"><h3>ابدأ من هنا</h3><p class="muted">كل مرة حد يجيبلك حاجة تصلّحها: سجّل اسمه ورقمه والعيب، وخد عربون لو حبيت. لما تخلص دوس «خلص» وهيتبعتله رسالة واتساب جاهزة إن شغله جاهز.</p>'
+      +'<button class="btn sec" onclick="seedDemo()" style="margin-top:10px">شوف مثال بأمر شغل تجريبي</button></div>';
+  }
+  if(!full()) h+='<div class="lock"><b>النسخة المجانية</b><div class="muted" style="margin-top:4px">بتسجّل لحد '+FREE_JOBS+' أوامر شغل في الشهر، وتشوف تقرير النهاردة. النسخة الكاملة بتفتح أوامر بلا حدود، وتقرير الشهر، ووصل استلام يتطبع أو يتبعت للعميل، وأرشيف كل الأوامر.</div><button class="btn sm" style="margin-top:10px;background:#14487a;color:#fff;border:0" onclick="openActivate()">عندي كود تفعيل</button></div>';
+  return h;
+}
+
+function vJobs(){
+  var list=sortedJobs();
+  if(jobFilter!=='all') list=list.filter(function(j){ return j.status===jobFilter });
+  if(jobSearch){
+    var q=jobSearch.toLowerCase();
+    list=list.filter(function(j){ return (j.cust||'').toLowerCase().indexOf(q)>=0 || (j.phone||'').indexOf(q)>=0 || (j.item||'').toLowerCase().indexOf(q)>=0 || String(j.no||'')===q });
+  }
+  var h='<input class="search" id="jobSearch" placeholder="دور باسم العميل أو الرقم أو رقم الأمر" value="'+esc(jobSearch)+'" oninput="jobSearch=this.value;render();document.getElementById(\'jobSearch\').focus()">';
+  var fl=[['all','الكل'],['open','تحت الإصلاح'],['ready','جاهز'],['delivered','اتسلم'],['canceled','ملغي']];
+  h+='<div class="chips">'+fl.map(function(f){ return '<button class="chip '+(jobFilter===f[0]?'on':'')+'" onclick="jobFilter=\''+f[0]+'\';render()">'+f[1]+'</button>' }).join('')+'</div>';
+  if(!list.length) h+='<div class="card"><p class="muted" style="margin:0">مفيش أوامر هنا. دوس «استلام شغل جديد» من الرئيسية.</p></div>';
+  else h+=list.map(jobCard).join('');
+  return h;
+}
+
+var repMode='day';
+function setRep(m){ if(m==='month'&&!full()){ openActivate(); return } repMode=m; render() }
+
+function vReport(){
+  var r=repMode==='day'?todayRange():monthRange();
+  var js=jobsIn(r);
+  var tot=0,lab=0,pd=0,rst=0;
+  js.forEach(function(j){ tot+=total(j); lab+=num(j.labor); pd+=paid(j); rst+=rest(j) });
+  var del=js.filter(function(j){ return j.status==='delivered' });
+  var h='<div class="chips">'
+    +'<button class="chip '+(repMode==='day'?'on':'')+'" onclick="setRep(\'day\')">النهاردة</button>'
+    +'<button class="chip '+(repMode==='month'?'on':'')+'" onclick="setRep(\'month\')">الشهر'+(full()?'':' 🔒')+'</button></div>';
+  h+='<div class="grid2">'
+    +'<div class="stat"><b>'+js.length+'</b><span>أوامر</span></div>'
+    +'<div class="stat"><b>'+sh(tot)+'</b><span>قيمة الأوامر</span></div>'
+    +'<div class="stat"><b class="green">'+sh(lab)+'</b><span>مصنعيتك</span></div>'
+    +'<div class="stat"><b class="blue">'+sh(pd)+'</b><span>اتحصّل</span></div>'
+    +'</div>';
+  h+='<div class="card" style="margin-top:12px">'
+    +'<div class="kv"><span>إجمالي قيمة الأوامر</span><b>'+money(tot)+'</b></div>'
+    +'<div class="kv"><span>قطع غيار (بتتحسب بسعرها)</span><b>'+money(tot-lab)+'</b></div>'
+    +'<div class="kv"><span>مصنعيتك (مكسبك)</span><b class="green">'+money(lab)+'</b></div>'
+    +'<div class="kv"><span>اتحصّل من العملاء</span><b class="blue">'+money(pd)+'</b></div>'
+    +'<div class="kv"><span>لسه عند العملاء</span><b class="red">'+money(rst)+'</b></div>'
+    +'<div class="kv"><span>أوامر اتسلّمت</span><b>'+del.length+'</b></div></div>';
+  if(del.length){
+    h+='<div class="card"><h3>الأوامر اللي اتسلّمت</h3><table class="rep"><tr><th>الأمر</th><th>العميل</th><th>الإجمالي</th><th>مصنعية</th></tr>'
+      +del.map(function(j){ return '<tr><td>#'+j.no+'</td><td>'+esc(j.cust||'—')+'</td><td>'+sh(total(j))+'</td><td class="green">'+sh(j.labor)+'</td></tr>' }).join('')
+      +'</table></div>';
+  }
+  if(repMode==='day'&&!full()){
+    h+='<div class="lock" style="margin-top:4px"><b>تقرير الشهر في النسخة الكاملة</b><div class="muted" style="margin-top:4px">تعرف شغلك في الشهر كله: عدد الأوامر، مصنعيتك، واللي حصّلته، وكل أمر اتسلّم.</div><button class="btn sm" style="margin-top:10px;background:#14487a;color:#fff;border:0" onclick="openActivate()">افتح النسخة الكاملة</button></div>';
+  }
+  return h;
+}
+
+function vSettings(){
+  var h='<div class="card"><h3>اسم الورشة</h3>'
+    +'<div class="field"><input id="shopInput" placeholder="مثال: ورشة النور — صيانة موبايلات" value="'+esc(db.shop)+'"></div>'
+    +'<button class="btn sec" onclick="saveShop()">حفظ الاسم</button></div>';
+  h+='<div class="card"><h3>النسخة</h3>'
+    +'<div class="kv"><span>الحالة</span><b class="'+(full()?'green':'amber')+'">'+(full()?'النسخة الكاملة ✓':'النسخة المجانية')+'</b></div>'
+    +'<div class="kv"><span>أوامر الشهر ده</span><b>'+monthCount()+(full()?'':' / '+FREE_JOBS)+'</b></div>'
+    +'<button class="btn" style="margin-top:12px" onclick="openActivate()">'+(full()?'تغيير الكود':'عندي كود تفعيل')+'</button>'
+    +'<div class="muted" style="margin-top:8px;font-size:13.5px">الكود بيشتغل من غير نت، وبيتفضل محفوظ على الجهاز ده.</div></div>';
+  h+='<div class="card"><h3>نسخة احتياطية</h3><p class="muted">نزّل ملف فيه كل أوامرك، واحفظه على الواتساب أو في الميموري. لو مسحت البرنامج أو غيّرت الموبايل، ترجّع بيه كل حاجة.</p>'
+    +'<button class="btn sec" onclick="exportData()">⬇️ نزّل نسخة احتياطية</button>'
+    +'<label class="btn ghost" style="margin-top:10px;text-align:center;line-height:22px">⬆️ رجّع من نسخة<input type="file" accept=".json,application/json" style="display:none" onchange="importData(this)"></label></div>';
+  h+='<div class="card"><h3>تثبيت على الموبايل</h3><p class="muted">خلّي البرنامج أيقونة على الشاشة الرئيسية ويفتح من غير نت.</p><button class="btn sec" onclick="openInstall()">إزاي أثبّته؟</button></div>';
+  h+='<div class="card"><h3>معلومات</h3><div class="muted" style="font-size:14px">ورشتي — الإصدار ١.٠<br>بياناتك محفوظة على الموبايل ده بس، مفيش سيرفر ولا حساب.<br>لو غيّرت الموبايل، اعمل نسخة احتياطية الأول.</div>'
+    +'<button class="btn warn" style="margin-top:12px" onclick="wipeAll()">امسح كل البيانات</button></div>';
+  return h;
+}
+
+function saveShop(){
+  var v=(document.getElementById('shopInput').value||'').trim();
+  db.shop=v; save(); render(); toast('تمام ✓');
+}
+function wipeAll(){
+  sheet('<h3>تمسح كل حاجة؟</h3><p class="muted">كل الأوامر والعملاء هيتمسحوا من الجهاز. اعمل نسخة احتياطية الأول لو محتاجها.</p>'
+    +'<button class="btn warn" onclick="doWipe()">امسح خلاص</button>'
+    +'<button class="btn sec" style="margin-top:10px" onclick="closeSheet()">لا، خلاص</button>');
+}
+function doWipe(){ db=blank(); save(); closeSheet(); setTab('home'); toast('اتمسح كله') }
+
+/* ================== استلام شغل جديد / تعديل ================== */
+function dateInputVal(ts){ if(!ts) return ''; var d=new Date(ts); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0') }
+
+function openJobForm(id){
+  var j=id?find(id):null;
+  if(!j && !full() && monthCount()>=FREE_JOBS){
+    sheet('<h3>وصلت لحد النسخة المجانية</h3><p class="muted">النسخة المجانية بتسجّل '+FREE_JOBS+' أوامر في الشهر، واستخدمت '+monthCount()+' منهم. النسخة الكاملة بتفتح أوامر بلا حدود.</p><button class="btn" onclick="openActivate()">افتح النسخة الكاملة</button><button class="btn sec" style="margin-top:10px" onclick="closeSheet()">تمام</button>');
+    return;
+  }
+  var due = j&&j.dueAt ? j.dueAt : Date.now()+2*86400000;
+  var h='<h3>'+(j?'تعديل أمر #'+j.no:'استلام شغل جديد')+'</h3>'
+    +'<div class="field"><label>اسم العميل *</label><input id="fCust" value="'+esc(j?j.cust:'')+'" placeholder="مثال: أحمد سيد"></div>'
+    +'<div class="field"><label>رقم الموبايل</label><input id="fPhone" inputmode="tel" value="'+esc(j?j.phone:'')+'" placeholder="01xxxxxxxxx"><div class="hint">عشان تبعتله رسالة واتساب جاهزة.</div></div>'
+    +'<div class="field"><label>الحاجة / الجهاز *</label><input id="fItem" value="'+esc(j?j.item:'')+'" placeholder="مثال: لابتوب Dell / تكييف ١.٥ حصان"></div>'
+    +'<div class="field"><label>العيب أو الشغل المطلوب</label><textarea id="fFault" rows="2" placeholder="مثال: مش بيشتغل خالص / بيسخن وبيقفل">'+esc(j?j.fault:'')+'</textarea></div>'
+    +'<div class="grid2">'
+    +'<div class="field"><label>قطع الغيار (ج.م)</label><input id="fParts" inputmode="numeric" value="'+(j?sh(j.parts):'')+'" placeholder="0"></div>'
+    +'<div class="field"><label>المصنعية (ج.م)</label><input id="fLabor" inputmode="numeric" value="'+(j?sh(j.labor):'')+'" placeholder="0"><div class="hint">دي مكسبك.</div></div>'
+    +'</div>'
+    +'<div class="grid2">'
+    +'<div class="field"><label>العربون المدفوع</label><input id="fPaid" inputmode="numeric" value="'+(j?sh(j.paid):'')+'" placeholder="0"></div>'
+    +'<div class="field"><label>التسليم المتوقع</label><input id="fDue" type="date" value="'+dateInputVal(due)+'"></div>'
+    +'</div>'
+    +'<div class="field"><label>ملاحظات</label><input id="fNote" value="'+esc(j?j.note:'')+'" placeholder="مثال: العميل مستعجل / الضمان شهر"></div>'
+    +'<button class="btn" onclick="saveJob('+(j?"'"+j.id+"'":'null')+')">'+(j?'حفظ التعديل':'تسجيل الأمر')+'</button>'
+    +'<button class="btn sec" style="margin-top:10px" onclick="closeSheet()">إلغاء</button>';
+  sheet(h);
+}
+
+function saveJob(id){
+  var cust=(document.getElementById('fCust').value||'').trim();
+  var item=(document.getElementById('fItem').value||'').trim();
+  if(!cust){ toast('اكتب اسم العميل'); return }
+  if(!item){ toast('اكتب الحاجة أو الجهاز'); return }
+  var dueV=document.getElementById('fDue').value;
+  var due=dueV?new Date(dueV+'T12:00:00').getTime():(Date.now()+2*86400000);
+  var j=id?find(id):null;
+  if(!j){
+    if(!full() && monthCount()>=FREE_JOBS){ closeSheet(); openActivate(); return }
+    j={id:uid(),no:db.counter++,cust:'',phone:'',item:'',fault:'',parts:0,labor:0,paid:0,status:'open',inAt:Date.now(),dueAt:due,outAt:0,note:''};
+    db.jobs.push(j);
+  }
+  j.cust=cust;
+  j.phone=(document.getElementById('fPhone').value||'').trim();
+  j.item=item;
+  j.fault=(document.getElementById('fFault').value||'').trim();
+  j.parts=num(document.getElementById('fParts').value);
+  j.labor=num(document.getElementById('fLabor').value);
+  j.paid=num(document.getElementById('fPaid').value);
+  j.dueAt=due;
+  j.note=(document.getElementById('fNote').value||'').trim();
+  save(); closeSheet(); render();
+  toast(id?'اتحفظ التعديل ✓':'اتسجل أمر #'+j.no+' ✓');
+  if(!id) openJob(j.id);
+}
+
+/* ================== تفاصيل الأمر ================== */
+function openJob(id){
+  var j=find(id); if(!j) return;
+  var h='<div class="row between"><h3 style="margin:0">'+(j.no?'#'+j.no+' · ':'')+esc(j.item)+'</h3><span class="pill '+j.status+'">'+ST[j.status]+'</span></div>'
+    +'<div style="margin-top:12px">'
+    +'<div class="kv"><span>العميل</span><b>'+esc(j.cust||'—')+'</b></div>'
+    +(j.phone?'<div class="kv"><span>الموبايل</span><b dir="ltr">'+esc(j.phone)+'</b></div>':'')
+    +(j.fault?'<div class="kv"><span>العيب / الشغل</span><b style="max-width:62%;text-align:left">'+esc(j.fault)+'</b></div>':'')
+    +'<div class="kv"><span>قطع الغيار</span><b>'+money(j.parts)+'</b></div>'
+    +'<div class="kv"><span>المصنعية</span><b>'+money(j.labor)+'</b></div>'
+    +'<div class="kv"><span>الإجمالي</span><b class="blue">'+money(total(j))+'</b></div>'
+    +'<div class="kv"><span>المدفوع</span><b class="green">'+money(paid(j))+'</b></div>'
+    +'<div class="kv"><span>الباقي</span><b class="'+(rest(j)>0?'red':'green')+'">'+money(rest(j))+'</b></div>'
+    +'<div class="kv"><span>استلام الشغل</span><b>'+fmtDT(j.inAt)+'</b></div>'
+    +'<div class="kv"><span>التسليم المتوقع</span><b>'+fmtDate(j.dueAt)+'</b></div>'
+    +(j.outAt?'<div class="kv"><span>اتسلّم فعليًا</span><b>'+fmtDT(j.outAt)+'</b></div>':'')
+    +(j.note?'<div class="kv"><span>ملاحظات</span><b style="max-width:62%;text-align:left">'+esc(j.note)+'</b></div>':'')
+    +'</div>';
+  if(j.status==='open') h+='<button class="btn acc" style="margin-top:14px" onclick="markReady(\''+j.id+'\')">✅ خلص — بلّغ العميل</button>';
+  if(j.status!=='delivered'&&j.status!=='canceled') h+='<button class="btn" style="margin-top:10px" onclick="deliverSheet(\''+j.id+'\')">📦 اتسلّم — سجّل الفلوس</button>';
+  h+='<button class="btn sec" style="margin-top:10px" onclick="msgSheet(\''+j.id+'\')">💬 رسالة للعميل على واتساب</button>';
+  h+='<button class="btn ghost" style="margin-top:10px" onclick="receipt(\''+j.id+'\')">🧾 وصل استلام'+(full()?'':' 🔒')+'</button>';
+  h+='<div class="grid2" style="margin-top:10px">'
+    +'<button class="btn sec" onclick="openJobForm(\''+j.id+'\')">✏️ تعديل</button>'
+    +'<button class="btn ghost" onclick="delJob(\''+j.id+'\')">🗑 حذف</button></div>';
+  if(j.status!=='canceled'&&j.status!=='delivered') h+='<button class="btn ghost" style="margin-top:10px;border-color:#f0c9c2;color:#c0392b" onclick="cancelJob(\''+j.id+'\')">إلغاء الأمر</button>';
+  sheet(h);
+}
+
+function markReady(id){
+  var j=find(id); if(!j) return;
+  j.status='ready'; save(); render(); closeSheet(); toast('اتعلم: جاهز للاستلام ✓');
+  setTimeout(function(){ msgSheet(id,'ready') },250);
+}
+function deliverSheet(id){
+  var j=find(id); if(!j) return;
+  sheet('<h3>تسليم أمر #'+j.no+'</h3>'
+    +'<div class="kv"><span>الإجمالي</span><b>'+money(total(j))+'</b></div>'
+    +'<div class="kv"><span>دفع قبل كده</span><b>'+money(paid(j))+'</b></div>'
+    +'<div class="kv"><span>الباقي</span><b class="red">'+money(rest(j))+'</b></div>'
+    +'<div class="field" style="margin-top:12px"><label>المبلغ اللي دفعه دلوقتي</label><input id="dPay" inputmode="numeric" value="'+sh(rest(j))+'" placeholder="0"></div>'
+    +'<button class="btn" onclick="doDeliver(\''+j.id+'\')">اتسلّم واستلم الفلوس</button>'
+    +'<button class="btn sec" style="margin-top:10px" onclick="closeSheet()">إلغاء</button>');
+}
+function doDeliver(id){
+  var j=find(id); if(!j) return;
+  var v=num(document.getElementById('dPay').value);
+  j.paid=paid(j)+v;
+  j.status='delivered'; j.outAt=Date.now();
+  save(); closeSheet(); render(); toast('اتسلّم ✓ '+(rest(j)>0?('باقي عليه '+money(rest(j))):'اتحسب كله'));
+}
+function cancelJob(id){
+  var j=find(id); if(!j) return;
+  j.status='canceled'; save(); closeSheet(); render(); toast('اتلغى');
+}
+function delJob(id){
+  sheet('<h3>تحذف الأمر؟</h3><p class="muted">هيتمسح من الدفتر خلاص.</p>'
+    +'<button class="btn warn" onclick="doDel(\''+id+'\')">امسح</button>'
+    +'<button class="btn sec" style="margin-top:10px" onclick="closeSheet()">لا</button>');
+}
+function doDel(id){
+  db.jobs=db.jobs.filter(function(j){ return j.id!==id });
+  save(); closeSheet(); render(); toast('اتمسح');
+}
+
+/* ================== رسائل واتساب ================== */
+function waPhone(p){
+  var d=String(p||'').replace(/[^\d]/g,'');
+  if(!d) return '';
+  if(d.indexOf('00')===0) d=d.slice(2);
+  if(d.indexOf('20')===0) return d;
+  if(d.charAt(0)==='0') return '20'+d.slice(1);
+  if(d.length===10) return '20'+d;
+  return d;
+}
+function waMsg(j,kind){
+  var shop=db.shop||'الورشة';
+  var head='أهلاً '+j.cust+'، ';
+  if(kind==='ready'){
+    return head+j.item+' بتاعك خلص وجاهز للاستلام في '+shop+'.'
+      +' التكلفة '+sh(total(j))+' ج.م'
+      +(paid(j)>0?(', المدفوع مقدمًا '+sh(paid(j))+' ج.م، والباقي '+sh(rest(j))+' ج.م'):'')
+      +'. رقم أمر الشغل #'+j.no+'.';
+  }
+  if(kind==='remind'){
+    return head+j.item+' مستني استلامك من '+shop+'.'
+      +(rest(j)>0?(' الباقي '+sh(rest(j))+' ج.م.'):'')
+      +' رقم أمر الشغل #'+j.no+'.';
+  }
+  return head+'استلمنا '+j.item+' في '+shop+'. رقم أمر الشغل #'+j.no
+    +(j.fault?(', والشغل المطلوب: '+j.fault):'')
+    +'. المتوقع يكون جاهز '+fmtDate(j.dueAt)+'. أي استفسار كلمنا.';
+}
+function sendWa(id,kind){
+  var j=find(id); if(!j) return;
+  var ph=waPhone(j.phone);
+  var txt=encodeURIComponent(waMsg(j,kind));
+  var url=ph?('https://wa.me/'+ph+'?text='+txt):('https://wa.me/?text='+txt);
+  window.open(url,'_blank');
+}
+function msgSheet(id,kind){
+  var j=find(id); if(!j) return;
+  var k=kind||(j.status==='ready'?'ready':'recv');
+  sheet('<h3>رسالة للعميل</h3>'
+    +'<p class="muted">اختار الرسالة، وهتفتح في واتساب جاهزة — تبعت زي ما هي.</p>'
+    +'<div class="card" style="background:#f0f6fb;margin:10px 0"><div style="font-size:15px;line-height:1.6">'+esc(waMsg(j,k))+'</div></div>'
+    +'<button class="btn" onclick="sendWa(\''+j.id+'\',\''+k+'\')">📲 افتح واتساب وابعت</button>'
+    +'<div class="grid3" style="margin-top:10px">'
+    +'<button class="btn sec sm" style="width:100%" onclick="msgSheet(\''+j.id+'\',\'recv\')">استلام</button>'
+    +'<button class="btn sec sm" style="width:100%" onclick="msgSheet(\''+j.id+'\',\'ready\')">جاهز</button>'
+    +'<button class="btn sec sm" style="width:100%" onclick="msgSheet(\''+j.id+'\',\'remind\')">تذكير</button>'
+    +'</div>'
+    +'<button class="btn ghost" style="margin-top:10px" onclick="closeSheet()">قفل</button>');
+}
+
+/* ================== وصل الاستلام ================== */
+function receiptHTML(j){
+  var shop=db.shop||'الورشة';
+  return '<div style="font-family:Tahoma,Arial,sans-serif;color:#000">'
+    +'<div style="text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:10px">'
+    +'<div style="font-size:20px;font-weight:800">'+esc(shop)+'</div>'
+    +'<div style="font-size:14px">وصل استلام شغل — أمر رقم #'+j.no+'</div></div>'
+    +'<table style="width:100%;font-size:14px;border-collapse:collapse">'
+    +'<tr><td style="padding:4px 0">التاريخ</td><td style="text-align:left">'+fmtDT(j.inAt)+'</td></tr>'
+    +'<tr><td style="padding:4px 0">العميل</td><td style="text-align:left">'+esc(j.cust)+'</td></tr>'
+    +(j.phone?'<tr><td style="padding:4px 0">الموبايل</td><td style="text-align:left">'+esc(j.phone)+'</td></tr>':'')
+    +'<tr><td style="padding:4px 0">الحاجة</td><td style="text-align:left">'+esc(j.item)+'</td></tr>'
+    +(j.fault?'<tr><td style="padding:4px 0">الشغل المطلوب</td><td style="text-align:left">'+esc(j.fault)+'</td></tr>':'')
+    +'<tr><td style="padding:4px 0">التسليم المتوقع</td><td style="text-align:left">'+fmtDate(j.dueAt)+'</td></tr>'
+    +'</table>'
+    +'<table style="width:100%;font-size:14px;border-collapse:collapse;margin-top:10px;border-top:1px solid #000">'
+    +'<tr><td style="padding:5px 0">قطع الغيار</td><td style="text-align:left">'+money(j.parts)+'</td></tr>'
+    +'<tr><td style="padding:5px 0">المصنعية</td><td style="text-align:left">'+money(j.labor)+'</td></tr>'
+    +'<tr><td style="padding:5px 0;font-weight:800">الإجمالي</td><td style="text-align:left;font-weight:800">'+money(total(j))+'</td></tr>'
+    +'<tr><td style="padding:5px 0">المدفوع</td><td style="text-align:left">'+money(paid(j))+'</td></tr>'
+    +'<tr><td style="padding:5px 0;font-weight:800">الباقي</td><td style="text-align:left;font-weight:800">'+money(rest(j))+'</td></tr>'
+    +'</table>'
+    +(j.note?'<div style="font-size:13px;margin-top:8px">ملاحظات: '+esc(j.note)+'</div>':'')
+    +'<div style="font-size:12.5px;margin-top:14px;border-top:1px dashed #000;padding-top:8px">'
+    +'العميل مسؤول عن استلام شغله في ميعاد التسليم. الورشة غير مسؤولة عن أي حاجة بعد ٣٠ يوم من إشعار الجاهزية.<br>توقيع العميل: .......................</div>'
+    +'</div>';
+}
+function receipt(id){
+  var j=find(id); if(!j) return;
+  if(!full()){ closeSheet(); openActivate(); return }
+  var area=document.getElementById('printArea');
+  area.innerHTML=receiptHTML(j);
+  closeSheet();
+  setTimeout(function(){ window.print() },200);
+}
+function shareReceipt(id){
+  var j=find(id); if(!j) return;
+  var txt='وصل استلام شغل من '+(db.shop||'الورشة')+' — أمر #'+j.no+'\n'
+    +'العميل: '+j.cust+'\nالحاجة: '+j.item+'\n'
+    +'الإجمالي: '+sh(total(j))+' ج.م\nالمدفوع: '+sh(paid(j))+' ج.م\nالباقي: '+sh(rest(j))+' ج.م\n'
+    +'التسليم المتوقع: '+fmtDate(j.dueAt);
+  var ph=waPhone(j.phone);
+  window.open(ph?('https://wa.me/'+ph+'?text='+encodeURIComponent(txt)):('https://wa.me/?text='+encodeURIComponent(txt)),'_blank');
+}
+
+/* ================== نسخة احتياطية ================== */
+function exportData(){
+  var data=JSON.stringify(db,null,1);
+  try{
+    var blob=new Blob([data],{type:'application/json'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='warsha-backup-'+dateInputVal(Date.now())+'.json';
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove() },1500);
+    toast('نزلت النسخة ✓');
+  }catch(e){ toast('مش قادر ينزّل — جرب من كروم') }
+}
+function importData(input){
+  var f=input.files&&input.files[0]; if(!f) return;
+  var r=new FileReader();
+  r.onload=function(){
+    try{
+      var d=JSON.parse(r.result);
+      if(!d||!d.jobs) throw new Error('bad');
+      db=d; if(!db.lic) db.lic={on:false,code:''}; if(!db.counter) db.counter=1;
+      save(); render(); toast('رجعت البيانات ✓ ('+db.jobs.length+' أمر)');
+    }catch(e){ toast('الملف مش صح') }
+  };
+  r.readAsText(f);
+}
+
+/* ================== التفعيل ================== */
+function openActivate(){
+  sheet('<h3>كود التفعيل</h3>'
+    +'<p class="muted">الكود بيوصلك على الواتساب بعد التحويل على فودافون كاش (01060106203). اكتبه هنا مرة واحدة ويفضل محفوظ على الجهاز.</p>'
+    +'<div class="field"><label>الكود</label><input id="actCode" inputmode="numeric" placeholder="0000-0000-0000" style="text-align:center;letter-spacing:2px;font-size:20px"></div>'
+    +'<button class="btn" onclick="doActivate()">فعّل النسخة الكاملة</button>'
+    +'<button class="btn ghost" style="margin-top:10px" onclick="closeSheet()">بعدين</button>'
+    +'<div class="muted" style="margin-top:12px;font-size:13.5px">لو الكود مش شغال، ابعتلنا على واتساب 01552488196.</div>');
+}
+function doActivate(){
+  var v=(document.getElementById('actCode').value||'');
+  if(checkCode(v)){
+    db.lic={on:true,code:digitsOnly(v)}; save(); closeSheet(); render(); toast('النسخة الكاملة اتفعلت ✓');
+  } else {
+    toast('الكود مش صح — راجعه تاني');
+  }
+}
+
+/* ================== تثبيت ================== */
+function openInstall(){
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPad|iPod/i.test(ua);
+  var steps = ios
+    ? '<div class="card"><b>على الآيفون (سفاري):</b><div class="muted" style="margin-top:6px">١) دوس زرار المشاركة ⬆️ تحت.<br>٢) اختار «إضافة إلى الشاشة الرئيسية».<br>٣) دوس «إضافة».</div></div>'
+    : '<div class="card"><b>على الأندرويد (كروم):</b><div class="muted" style="margin-top:6px">١) من فوق على اليمين دوس النقط الثلاثة ⋮<br>٢) اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».<br>٣) دوس «تثبيت».</div></div>';
+  sheet('<h3>ثبّت ورشتي على موبايلك</h3>'+steps
+    +'<div class="muted">بعد التثبيت هتلاقي أيقونة «ورشتي» على الشاشة، وتفتح على طول من غير نت.</div>'
+    +'<button class="btn" style="margin-top:14px" onclick="closeSheet()">تمام</button>');
+}
+
+/* ================== مثال ================== */
+function seedDemo(){
+  var now=Date.now();
+  if(!db.shop){ db.shop='ورشة النور' }
+  var endOfToday=todayRange()[1]-1000;
+  var demo=[
+    {cust:'أحمد سيد',phone:'01000000001',item:'لابتوب Dell',fault:'مش بيفتح خالص',parts:0,labor:250,paid:100,status:'open',dueAt:endOfToday,note:'العميل مستعجل'},
+    {cust:'محمود عبد الله',phone:'01000000002',item:'تكييف ١.٥ حصان',fault:'بيسخن وصوته عالي',parts:400,labor:200,paid:0,status:'ready',dueAt:now-86400000},
+    {cust:'سمير النجار',phone:'01000000003',item:'ماكينة حلاقة',fault:'البطارية مش بتشحن',parts:120,labor:80,paid:200,status:'delivered',dueAt:now-2*86400000,note:'اتصلح والضمان شهر'},
+    {cust:'هشام فتحي',phone:'01000000004',item:'شاشة سامسونج ٥٥',fault:'الباور بينور ويطفي',parts:0,labor:300,paid:0,status:'open',dueAt:now+3*86400000}
+  ];
+  demo.forEach(function(d){
+    if(db.jobs.some(function(x){ return x.cust===d.cust && x.item===d.item })) return;
+    db.jobs.push({id:uid(),no:db.counter++,cust:d.cust,phone:d.phone,item:d.item,fault:d.fault,parts:d.parts,labor:d.labor,paid:d.paid,status:d.status,inAt:now-3600000,dueAt:d.dueAt,outAt:d.status==='delivered'?now:0,note:d.note||''});
+  });
+  save(); render(); toast('دي أوامر مثال — امسحها وقت ما تحب');
+}
+
+/* ================== الإقلاع ================== */
+function params(){
+  var p={}, h=location.hash.replace(/^#/,'');
+  h.split('&').forEach(function(kv){ if(!kv) return; var a=kv.split('='); p[a[0]]=a.length>1?a[1]:'1' });
+  return p;
+}
+function boot(){
+  var p=params();
+  if(p.silent) window.__silent=1;
+  if(p.demo) seedDemo();
+  if(p.tab) tab=p.tab;
+  if(p.shop){ db.shop=decodeURIComponent(p.shop); save() }
+  render();
+  if(p.job){ var jj=(p.job==='first'?db.jobs[0]:find(p.job)); if(jj) openJob(jj.id); }
+  if(p.sheet==='new') openJobForm();
+  if(p.lic){ openActivate(); var el=document.getElementById('actCode'); if(el&&p.lic!=='1') el.value=decodeURIComponent(p.lic) }
+  if(p.selftest) runSelfTest();
+}
+
+/* ================== اختبار ذاتي ================== */
+function runSelfTest(){
+  var out=[], pass=0, fail=0;
+  function ok(name,cond,extra){ if(cond){ pass++; out.push('PASS  '+name) } else { fail++; out.push('FAIL  '+name+(extra?('  → '+extra):'')) } }
+  var backup=JSON.stringify(db);
+  try{
+    db=blank();
+    ok('num عربي', num('١٢٣')===123, num('١٢٣'));
+    ok('num فاضي', num('')===0);
+    ok('money', money(1500)==='1,500 ج.م', money(1500));
+    var j={id:'t1',no:1,cust:'أحمد',phone:'01012345678',item:'لابتوب',fault:'مش بيفتح',parts:400,labor:250,paid:100,status:'open',inAt:Date.now(),dueAt:Date.now()+86400000,outAt:0,note:''};
+    ok('الإجمالي', total(j)===650, total(j));
+    ok('الباقي', rest(j)===550, rest(j));
+    ok('waPhone', waPhone('01012345678')==='201012345678', waPhone('01012345678'));
+    ok('waPhone دولي', waPhone('+20 101 234 5678')==='201012345678', waPhone('+20 101 234 5678'));
+    ok('رسالة جاهز فيها الباقي', waMsg(j,'ready').indexOf('550')>0, waMsg(j,'ready'));
+    ok('رسالة استلام', waMsg(j,'recv').indexOf('#1')>0);
+
+    var code=codeFor(1);
+    ok('كود التفعيل الصحيح', checkCode(code)===true, code);
+    ok('كود غلط', checkCode('1111-2222-3333')===false);
+    ok('كود بصيغة عربية', checkCode(prettyCode(code).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'.charAt(+d) }))===true);
+
+    db.jobs.push(j); db.counter=2; save();
+    var re=load();
+    ok('الحفظ على الجهاز', re.jobs.length===1 && re.jobs[0].cust==='أحمد');
+
+    render();
+    ok('الرئيسية بتعرض أمر تحت الإصلاح', document.getElementById('view').innerHTML.indexOf('تحت الإصلاح')>0);
+    setTab('jobs');
+    ok('قائمة الأوامر فيها العميل', document.getElementById('view').innerHTML.indexOf('أحمد')>0);
+    setTab('report');
+    ok('التقرير فيه مصنعية', document.getElementById('view').innerHTML.indexOf('مصنعيتك')>0);
+
+    j.status='ready'; save();
+    deliverSheet('t1');
+    document.getElementById('dPay').value='550';
+    doDeliver('t1');
+    ok('اتسلم واتحسب كله', find('t1').status==='delivered' && rest(find('t1'))===0, find('t1').status+' '+rest(find('t1')));
+    ok('تاريخ التسليم اتسجل', find('t1').outAt>0);
+
+    var rec=receiptHTML(find('t1'));
+    ok('الوصل فيه اسم الورشة/العميل', rec.indexOf('أحمد')>0 && rec.indexOf('الإجمالي')>0);
+
+    db.lic={on:false,code:''}; db.jobs=[]; db.counter=1;
+    for(var i=0;i<FREE_JOBS;i++){ db.jobs.push({id:'x'+i,no:i+1,cust:'ع'+i,item:'حاجة',parts:0,labor:10,paid:0,status:'delivered',inAt:Date.now(),dueAt:Date.now(),outAt:Date.now(),note:''}) }
+    save(); render();
+    openJobForm();
+    ok('حد النسخة المجانية بيمنع', document.getElementById('sheetBody').innerHTML.indexOf('وصلت لحد')>0);
+    closeSheet();
+    db.lic={on:true,code:'test'};
+    openJobForm();
+    ok('الكاملة بتفتح الفورم', document.getElementById('sheetBody').innerHTML.indexOf('اسم العميل')>0);
+    closeSheet();
+
+    var exp=JSON.stringify(db);
+    ok('النسخة الاحتياطية JSON صالح', JSON.parse(exp).jobs.length===FREE_JOBS);
+  }catch(e){
+    fail++; out.push('FAIL  استثناء: '+e.message);
+  }
+  db=JSON.parse(backup); save(); render();
+  var pre=document.createElement('pre');
+  pre.id='selftestOut';
+  pre.style.cssText='position:fixed;inset:0;z-index:999;background:#fff;color:#000;font-size:11px;padding:8px;overflow:auto;direction:ltr;text-align:left;white-space:pre-wrap';
+  pre.textContent='SELFTEST pass='+pass+' fail='+fail+'\n'+out.join('\n');
+  document.body.appendChild(pre);
+  window.__selftest={pass:pass,fail:fail,results:out};
+}
+
+/* service worker */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').catch(function(){}) });
+}
+
+boot();
+</script>
+</body>
+</html>
